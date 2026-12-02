@@ -55,3 +55,8 @@ VITE_API_URL=http://127.0.0.1:5000
 
 Front end: Vercel
 Back end: Render
+
+## Deployment
+
+Front end: https://module12-auth.vercel.app/
+Back end: https://module12-auth-api.onrender.com/

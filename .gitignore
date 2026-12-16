@@ -25,4 +25,4 @@ dist-ssr
 
 backend/venv/
 backend/__pycache__/
-.env
+.envcoverage/

@@ -1,62 +1,33 @@
-# Module 12 - Authentication Flow
+## Module 13 - Testing React Applications
 
-A Student Portal built using React, TypeScript, and Flask.
+This project uses Vitest and React Testing Library
+to test application behavior.
 
-## Features
+### Run Tests
 
-- Login and logout
-- JWT authentication
-- AuthContext
+npm test -- --run
+
+### Generate Coverage Report
+
+npm run coverage
+
+### Testing Results
+
+- Test files: 6 passed
+- Tests: 16 passed
+- Statement coverage: 88.70%
+- Branch coverage: 85.71%
+- Function coverage: 82.35%
+- Line coverage: 88.52%
+
+### Tested Features
+
+- Component rendering
+- User interactions
+- Login form
+- Navigation
+- Mocked API requests
+- Error handling
 - Protected routes
-- Persistent login sessions
-- Student and admin roles
-- Role-based dashboards
-- Server-side authorization
-
-## Technologies
-
-- React
-- TypeScript
-- Vite
-- React Router
-- Flask
-- Flask-JWT-Extended
-
-## Demo Accounts
-
-Student:
-- Username: student
-- Password: password
-
-Admin:
-- Username: admin
-- Password: password
-
-These accounts are for demonstration purposes only.
-
-## Run Front End
-
-npm install
-npm run dev
-
-## Run Back End
-
-cd backend
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python app.py
-
-## Environment Variable
-
-VITE_API_URL=http://127.0.0.1:5000
-
-## Deployment
-
-Front end: Vercel
-Back end: Render
-
-## Deployment
-
-Front end: https://module12-auth.vercel.app/
-Back end: https://module12-auth-api.onrender.com/
+- Role-based rendering
+- Logout functionality
